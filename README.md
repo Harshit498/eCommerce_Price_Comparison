@@ -67,7 +67,7 @@ npm start  # Runs the frontend server
 This project was built as part of **[Hills The Hack]**, aiming to revolutionize the online shopping experience using AI and real-time data aggregation.
 ## Contributor Name:
 Lavi Bansal, 
-Harshit Khandelwal,
+Ankit Kumar,
 Akash Rajpoot
 
 
@@ -87,11 +87,10 @@ We welcome contributions! If you'd like to enhance the platform, follow these st
 
 For any questions or feedback, feel free to contact:
 
-Author - Ankit kumar 
+Author - Harshit Khandelwal
 
-Email: your-ankitrajj1068@gmail.com 
+Email: your-harshitkhandelwal803@gmail.com
  
-GitHub: ankit-kumarz
+GitHub: Harshit498
 
-📌 **GitHub Repository**:-- [https://github.com/ankit-kumarz/ECommerce__Price_Comparison_Traker]
 
